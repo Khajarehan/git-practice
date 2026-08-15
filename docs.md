@@ -1,1 +1,1 @@
-This project is for learning version control.
+This project is for learing version control.
